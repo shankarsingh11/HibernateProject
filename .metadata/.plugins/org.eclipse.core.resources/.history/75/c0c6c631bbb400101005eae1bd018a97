@@ -1,0 +1,46 @@
+package com.hibernate;
+
+import java.util.List;
+
+import org.hibernate.HibernateException;
+import org.hibernate.Session;
+import org.hibernate.Filter;
+
+import com.hibernate.entity.BankAccount;
+import com.hibernate.utility.Hibernateutil;
+
+import jakarta.persistence.criteria.CriteriaQuery;
+
+public class SelectAppUsingCriterianAPI {
+
+	@SuppressWarnings({ "deprecation", "rawtypes" })
+	public static void main(String[] args) {
+		Session session = null;
+
+		try {
+
+			session = Hibernateutil.getSession();
+
+			Filter filter = session.enableFilter("FILTER_BANK_ACCOUNT_STATUS");
+			filter.setParameter("accType1", "blocked");
+			filter.setParameter("accType2", "closed");
+
+			
+			
+			 session.disableFilter("FILTER_BANK_ACCOUNT_STATUS");
+
+			
+
+		} catch (HibernateException he) {
+
+			he.printStackTrace();
+
+		} finally {
+
+			Hibernateutil.closeSession(session);
+			Hibernateutil.closeSessionFactory();
+		}
+
+	}
+
+}

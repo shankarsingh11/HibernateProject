@@ -1,0 +1,37 @@
+package com.hibernate;
+
+import org.hibernate.HibernateException;
+import org.hibernate.Session;
+import org.hibernate.query.Query;
+
+import com.hibernate.utility.Hibernateutil;
+
+public class TestApp {
+
+	public static void main(String[] args) {
+		
+		
+		Session session = null;
+		
+		
+		try {
+			
+			session = Hibernateutil.getSession();
+			
+			Query query = session.createQuery("FROM com.hibernate.entity.Product");  // Select *from product
+			
+			
+			
+		}catch(HibernateException he) {
+			
+			he.printStackTrace();
+			
+		}finally {
+			
+			Hibernateutil.closeSession(session);
+			Hibernateutil.closeSessionFactory();
+		}
+
+	}
+
+}

@@ -1,0 +1,11 @@
+eclipse.preferences.version=1
+org.eclipse.jdt.core.codeComplete.visibilityCheck=enabled
+org.eclipse.jdt.core.compiler.codegen.targetPlatform=21
+org.eclipse.jdt.core.compiler.compliance=21
+org.eclipse.jdt.core.compiler.release=enabled
+org.eclipse.jdt.core.compiler.source=21
+org.eclipse.jdt.core.userLibrary.hibernate=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<userlibrary systemlibrary\="false" version\="2">\r\n\t<archive path\="D\:/jars/hibernate-core-7.1.2.Final.jar"/>\r\n</userlibrary>\r\n
+org.eclipse.jdt.core.userLibrary.hibernate-jar=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<userlibrary systemlibrary\="false" version\="2">\r\n\t<archive path\="D\:/jars/hibernate-core-7.1.0.Final.jar"/>\r\n</userlibrary>\r\n
+org.eclipse.jdt.core.userLibrary.hikaricp=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<userlibrary systemlibrary\="false" version\="2">\r\n\t<archive path\="D\:/jars/HikariCP-7.0.2.jar"/>\r\n</userlibrary>\r\n
+org.eclipse.jdt.core.userLibrary.jstl=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<userlibrary systemlibrary\="false" version\="2">\r\n\t<archive path\="D\:/jars/jstl-1.2.jar"/>\r\n</userlibrary>\r\n
+org.eclipse.jdt.core.userLibrary.mysqllib=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<userlibrary systemlibrary\="false" version\="2">\r\n\t<archive path\="C\:/Program Files/Mysql/mysql-connector-j-9.4.0/mysql-connector-j-9.4.0.jar"/>\r\n</userlibrary>\r\n

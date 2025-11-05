@@ -1,0 +1,10 @@
+package com.HBDemo.util;
+
+public class HibernateUtil {
+	
+	
+private static Session = null;
+
+	
+
+}

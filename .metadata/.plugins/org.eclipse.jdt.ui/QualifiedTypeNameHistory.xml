@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="org.hibernate.internal.build.AllowSysOut"/>
+    <fullyQualifiedTypeName name="com.hibernate.utility.HibernateUtil"/>
+    <fullyQualifiedTypeName name="com.hibernate.entity.Employee"/>
+    <fullyQualifiedTypeName name="com.hibernate.util.HibernateUtil"/>
+    <fullyQualifiedTypeName name="java.text.SimpleDateFormat"/>
+    <fullyQualifiedTypeName name="java.util.Random"/>
+    <fullyQualifiedTypeName name="com.hibernate.idgenerator.MyCustomGenerator"/>
+    <fullyQualifiedTypeName name="java.util.Properties"/>
+    <fullyQualifiedTypeName name="com.hibernate.entity.Student"/>
+    <fullyQualifiedTypeName name="com.hibernate.utility.Hibernateutil"/>
+    <fullyQualifiedTypeName name="com.hibernate.service.CrudOperation"/>
+    <fullyQualifiedTypeName name="org.hibernate.LockMode"/>
+    <fullyQualifiedTypeName name="org.hibernate.LockOptions"/>
+    <fullyQualifiedTypeName name="com.hibernate.entity.BankAccount"/>
+    <fullyQualifiedTypeName name="jakarta.persistence.GenerationType"/>
+    <fullyQualifiedTypeName name="com.hibernate.entity.InsurancePolicy"/>
+</qualifiedTypeNameHistroy>

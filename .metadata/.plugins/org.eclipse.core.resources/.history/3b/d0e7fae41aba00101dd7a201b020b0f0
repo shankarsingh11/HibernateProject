@@ -1,0 +1,5 @@
+package com.HBDemo.util;
+
+public class HibernateUtil {
+
+}

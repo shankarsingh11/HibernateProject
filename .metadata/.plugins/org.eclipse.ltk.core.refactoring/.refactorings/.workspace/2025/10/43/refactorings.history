@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;HB-HQLAPP&apos; to &apos;HB-HQLSelectApp&apos;" description="Rename resource &apos;HB-HQLAPP&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/HB-HQLAPP" name="HB-HQLSelectApp" stamp="1761218542241" updateReferences="true"/>&#x0A;<refactoring comment="Copy Project &apos;HB-HQLSelectApp&apos;" description="Copy Project &apos;HB-HQLSelectApp&apos;" destination="C:/Users/shank/OneDrive/Desktop/FullStack Developmet" element="/HB-HQLSelectApp" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="HB-HQLNonSelectApp" stamp="1761218563495"/>
+</session>

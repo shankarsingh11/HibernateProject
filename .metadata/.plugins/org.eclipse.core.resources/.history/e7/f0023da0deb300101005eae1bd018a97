@@ -1,0 +1,67 @@
+package com.hibernate;
+
+import java.util.List;
+
+import org.hibernate.HibernateException;
+import org.hibernate.Session;
+import org.hibernate.procedure.ProcedureCall;
+
+import com.hibernate.entity.Product;
+import com.hibernate.utility.Hibernateutil;
+
+import jakarta.persistence.ParameterMode;
+
+/*
+ 
+ CREATE DEFINER=`root`@`localhost` PROCEDURE `P_Get_Product_Details_By_Id`(IN id int,OUT NAME varchar(50),OUT rate int,OUT qnt int)
+BEGIN
+  select pname,price,qty into NAME,rate,qnt 
+                    from product 
+                           where pid = id;
+END
+   
+   */
+
+public class SelectApp2 {
+
+	public static void main(String[] args) {
+
+		Session session = null;
+		try {
+
+			session = Hibernateutil.getSession();
+            
+			Integer pid = 1;
+
+			// Creating ProcedureCall Object
+			ProcedureCall procedureCall = session.createStoredProcedureCall("P_Get_Product_Details_By_Id");
+
+			// Register the first parameter as an IN parameter of type String
+			procedureCall.registerParameter(1, Integer.class, ParameterMode.IN);
+			procedureCall.registerParameter(2, Integer.class, ParameterMode.OUT);
+			procedureCall.registerParameter(3, Integer.class, ParameterMode.OUT);
+
+			//Bind the value for the parameter
+			procedureCall.setParameter(1, pid);
+			
+			// Execute the result
+			Integer price = (Integer)procedureCall.getOutputParameterValue(2);
+			Integer qty = (Integer) procedureCall.getOutputParameterValue(3);
+			
+			// Process the result
+			System.out.println("PID\tPRICE\tQTY");
+			System.out.println(pid + "\t" + price + "\t" + qty);
+			
+
+		} catch (HibernateException he) {
+			he.printStackTrace();
+
+		} finally {
+
+			Hibernateutil.closeSession(session);
+			Hibernateutil.closeSessionFactory();
+		}
+
+	}
+
+}

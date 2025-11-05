@@ -1,0 +1,46 @@
+package com.hibernate;
+
+import org.hibernate.HibernateException;
+import org.hibernate.Session;
+import org.hibernate.query.Query;
+
+import com.hibernate.entity.Product;
+import com.hibernate.utility.Hibernateutil;
+
+public class UpdateApp {
+
+	public static void main(String[] args) {
+
+		Session session = null;
+
+		try {
+
+			session = Hibernateutil.getSession();
+
+			// Prepare Query object to hold HQL
+			Query<Product> query2 = session
+					.createQuery("UPDATE Product SET qty = qty+:newqty WHERE pname like :initalletter", Product.class);
+
+			// Set Parameter Values
+
+			query2.setParameter("newqty", 10);
+			query2.setParameter("initalletter", "f%");
+
+			// Execute query
+			int rowAffected = query2.executeUpdate();
+
+			System.out.println(" no of row affected ::" + rowAffected);
+
+		} catch (HibernateException he) {
+
+			he.printStackTrace();
+
+		} finally {
+
+			Hibernateutil.closeSession(session);
+			Hibernateutil.closeSessionFactory();
+		}
+
+	}
+
+}

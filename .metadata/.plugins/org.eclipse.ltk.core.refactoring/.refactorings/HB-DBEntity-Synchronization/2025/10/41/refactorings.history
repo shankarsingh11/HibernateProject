@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;HibernateUtil.java&apos; to &apos;HB-01CrudApp/src/main/java/com.hibernate.utility&apos;&#x0D;&#x0A;- Original project: &apos;HB-DBEntity-Synchronization&apos;&#x0D;&#x0A;- Destination element: &apos;HB-01CrudApp/src/main/java/com.hibernate.utility&apos;&#x0D;&#x0A;- Original element: &apos;com.hibernate.utility.HibernateUtil.java&apos;" description="Copy compilation unit" destination="=HB-01CrudApp/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.hibernate.utility" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.hibernate.utility{HibernateUtil.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1759901905136" units="1" version="1.0"/>
+</session>

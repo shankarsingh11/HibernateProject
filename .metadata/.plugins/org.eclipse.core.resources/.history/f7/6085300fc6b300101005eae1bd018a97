@@ -1,0 +1,42 @@
+package com.hibernate;
+
+import org.hibernate.HibernateException;
+import org.hibernate.Session;
+import org.hibernate.Transaction;
+import org.hibernate.query.NativeQuery;
+
+import com.hibernate.utility.Hibernateutil;
+
+public class InsertApp {
+
+	@SuppressWarnings("unchecked")
+	public static void main(String[] args) {
+
+		Session session = null;
+		Transaction transaction = null;
+		try {
+
+			session = Hibernateutil.getSession();
+			transaction = session.beginTransaction();
+
+			NativeQuery nativeQuery = session.createNativeQuery("insert into insurancepolicy(pName,pType,tenure) values(?,?,?)");
+
+			// Setting the parameter
+			nativeQuery.setParameter(1, "Janadhan yojna");
+			nativeQuery.setParameter(2, "yearly");
+			nativeQuery.setParameter(3, 24);
+			
+           
+		} catch (HibernateException he) {
+
+			he.printStackTrace();
+
+		} finally {
+
+			Hibernateutil.closeSession(session);
+			Hibernateutil.closeSessionFactory();
+		}
+
+	}
+
+}

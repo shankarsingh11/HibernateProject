@@ -1,0 +1,36 @@
+package com.hibernate;
+
+
+import org.hibernate.HibernateException;
+import org.hibernate.Session;
+import org.hibernate.query.NativeQuery;
+
+import com.hibernate.utility.Hibernateutil;
+
+public class SelectApp {
+
+	@SuppressWarnings({ "unchecked", "deprecation" })
+	public static void main(String[] args) {
+
+		Session session = null;
+		try {
+
+			session = Hibernateutil.getSession();
+
+			NativeQuery<String> nativeQuery = session
+					.createNativeQuery("Select pName From InsurancePolicy Where tenure > ? and tenure < ?");
+
+			
+           
+		} catch (HibernateException he) {
+			he.printStackTrace();
+
+		} finally {
+
+			Hibernateutil.closeSession(session);
+			Hibernateutil.closeSessionFactory();
+		}
+
+	}
+
+}
